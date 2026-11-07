@@ -1,74 +1,74 @@
 {
- "asOf": "2026-10-30T20:03:42Z",
- "label": "Oct 30, 2026 close",
+ "asOf": "2026-11-06T21:03:15Z",
+ "label": "Nov 6, 2026 close",
  "source": "Yahoo chart (price); market cap = price x baseline share count; SEC XBRL (TTM revenue)",
- "refreshedAt": "2026-10-31T16:45:39Z",
+ "refreshedAt": "2026-11-07T15:15:00Z",
  "quotes": {
   "CRWV": {
-   "price": 54.87,
-   "mcap": 30.27,
+   "price": 46.4,
+   "mcap": 25.59,
    "ttm": 7.59,
    "q": "Q3'25–Q2'26"
   },
   "ORCL": {
-   "price": 130.67,
-   "mcap": 396.13,
+   "price": 116.1,
+   "mcap": 351.96,
    "ttm": 71.776,
    "q": "FQ2'26–FQ1'27"
   },
   "MSFT": {
-   "price": 521.91,
-   "mcap": 3875.14,
+   "price": 530.61,
+   "mcap": 3939.74,
    "ttm": 346.445,
    "q": "4Q to Sep 2026"
   },
   "GOOGL": {
-   "price": 279.84,
-   "mcap": 3422.63,
+   "price": 284.78,
+   "mcap": 3483.05,
    "ttm": 471.097,
    "q": "4Q to Sep 2026"
   },
   "NVDA": {
-   "price": 204.64,
-   "mcap": 4931.54,
+   "price": 186.64,
+   "mcap": 4497.77,
    "ttm": 302.969,
    "q": "FQ3'26–FQ2'27"
   },
   "AMD": {
-   "price": 504.8,
-   "mcap": 824.09,
-   "ttm": 41.305,
-   "q": "Q3'25–Q2'26"
+   "price": 449.04,
+   "mcap": 733.06,
+   "ttm": 45.436,
+   "q": "4Q to Sep 2026"
   },
   "AVGO": {
-   "price": 326.08,
-   "mcap": 1556.26,
+   "price": 293.69,
+   "mcap": 1401.68,
    "ttm": 89.104,
    "q": "FQ4'25–FQ3'26"
   },
   "ARM": {
-   "price": 205.97,
-   "mcap": 219.17,
-   "ttm": 5.156,
-   "q": "FQ2'26–FQ1'27"
+   "price": 174.62,
+   "mcap": 185.81,
+   "ttm": 5.464,
+   "q": "4Q to Sep 2026"
   },
   "TSM": {
-   "price": 406.13,
-   "mcap": 2107.65,
+   "price": 375.44,
+   "mcap": 1948.38,
    "ttm": 142.93,
    "q": "Q3'25–Q2'26"
   },
   "DELL": {
-   "price": 424.3,
-   "mcap": 269.62,
+   "price": 328.53,
+   "mcap": 208.76,
    "ttm": 151.197,
    "q": "FQ3'26–FQ2'27"
   },
   "ANET": {
-   "price": 168.86,
-   "mcap": 213.0,
-   "ttm": 10.541,
-   "q": "Q3'25–Q2'26"
+   "price": 170.8,
+   "mcap": 215.44,
+   "ttm": 11.89,
+   "q": "4Q to Sep 2026"
   }
  }
 }
