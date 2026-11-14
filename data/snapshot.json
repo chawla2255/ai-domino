@@ -1,72 +1,72 @@
 {
- "asOf": "2026-11-06T21:03:15Z",
- "label": "Nov 6, 2026 close",
+ "asOf": "2026-11-13T21:02:55Z",
+ "label": "Nov 13, 2026 close",
  "source": "Yahoo chart (price); market cap = price x baseline share count; SEC XBRL (TTM revenue)",
- "refreshedAt": "2026-11-07T15:15:00Z",
+ "refreshedAt": "2026-11-14T15:21:36Z",
  "quotes": {
   "CRWV": {
-   "price": 46.4,
-   "mcap": 25.59,
-   "ttm": 7.59,
-   "q": "Q3'25–Q2'26"
+   "price": 53.13,
+   "mcap": 29.31,
+   "ttm": 9.886,
+   "q": "4Q to Sep 2026"
   },
   "ORCL": {
-   "price": 116.1,
-   "mcap": 351.96,
+   "price": 125.35,
+   "mcap": 380.0,
    "ttm": 71.776,
    "q": "FQ2'26–FQ1'27"
   },
   "MSFT": {
-   "price": 530.61,
-   "mcap": 3939.74,
+   "price": 523.88,
+   "mcap": 3889.77,
    "ttm": 346.445,
    "q": "4Q to Sep 2026"
   },
   "GOOGL": {
-   "price": 284.78,
-   "mcap": 3483.05,
+   "price": 295.77,
+   "mcap": 3617.46,
    "ttm": 471.097,
    "q": "4Q to Sep 2026"
   },
   "NVDA": {
-   "price": 186.64,
-   "mcap": 4497.77,
+   "price": 162.85,
+   "mcap": 3924.46,
    "ttm": 302.969,
    "q": "FQ3'26–FQ2'27"
   },
   "AMD": {
-   "price": 449.04,
-   "mcap": 733.06,
+   "price": 534.06,
+   "mcap": 871.86,
    "ttm": 45.436,
    "q": "4Q to Sep 2026"
   },
   "AVGO": {
-   "price": 293.69,
-   "mcap": 1401.68,
+   "price": 347.01,
+   "mcap": 1656.16,
    "ttm": 89.104,
    "q": "FQ4'25–FQ3'26"
   },
   "ARM": {
-   "price": 174.62,
-   "mcap": 185.81,
+   "price": 190.53,
+   "mcap": 202.74,
    "ttm": 5.464,
    "q": "4Q to Sep 2026"
   },
   "TSM": {
-   "price": 375.44,
-   "mcap": 1948.38,
+   "price": 398.73,
+   "mcap": 2069.25,
    "ttm": 142.93,
    "q": "Q3'25–Q2'26"
   },
   "DELL": {
-   "price": 328.53,
-   "mcap": 208.76,
+   "price": 344.53,
+   "mcap": 218.93,
    "ttm": 151.197,
    "q": "FQ3'26–FQ2'27"
   },
   "ANET": {
-   "price": 170.8,
-   "mcap": 215.44,
+   "price": 197.29,
+   "mcap": 248.86,
    "ttm": 11.89,
    "q": "4Q to Sep 2026"
   }
